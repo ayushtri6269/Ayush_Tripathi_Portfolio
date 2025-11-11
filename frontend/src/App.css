@@ -1,0 +1,58 @@
+.App {
+  min-height: 100vh;
+}
+
+/* Gradient background for hero */
+.hero-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Card hover effects */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Skill badge animation */
+.skill-badge {
+  transition: all 0.3s ease;
+}
+
+.skill-badge:hover {
+  transform: scale(1.1);
+}
+
+/* Project image overlay */
+.project-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.project-img-wrapper img {
+  transition: transform 0.3s ease;
+}
+
+.project-img-wrapper:hover img {
+  transform: scale(1.1);
+}
+
+/* Smooth scroll offset for navbar */
+section {
+  scroll-margin-top: 70px;
+}
+
+/* Social icons */
+.social-icon {
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-3px);
+  opacity: 0.8;
+}
